@@ -1,7 +1,7 @@
 // 홈 화면에 추가한 웹 게임은 새로고침이 없어 예전 버전이 계속 보임.
 // 켤 때와 다시 열 때 version.txt 를 물어보고, 새 빌드가 있으면 새 주소로 다시 엶. 저장은 주소의 ?v= 와 상관없이 그대로 남음
 (function () {
-	const BUILD = 'e95aacb5e';
+	const BUILD = 'ac3780023';
 	const load = window.fetch.bind(window);
 	let next = '';
 	let shownAt = Date.now();
